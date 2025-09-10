@@ -1,0 +1,160 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fonte e layout */
+body {
+  font-family: 'Arial Rounded MT Bold', Arial, sans-serif;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #222;
+}
+
+/* Containers */
+#game-container {
+  width: 90%;
+  max-width: 800px;
+  background: #b2d7f5;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.screen {
+  display: none;
+    
+}
+.screen.active {
+  display: block;
+
+}
+
+/* Títulos */
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #ce20d4;
+  box-shadow: #5127c7 3px 3px 20px 3px;
+  animation: bounce 2s infinite;
+}
+
+.subtitle {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+/* Botões */
+.btn {
+  padding: 12px 25px;
+  margin: 10px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  background: rgb(196, 13, 125);
+  color: #000;
+  transition: transform 0.2s, background 0.3s;
+}
+.btn:hover {
+  transform: scale(1.1);
+  background: #005bb5;
+}
+
+/* Cards */
+#cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.card {
+  width: 100%;
+  height: 120px;
+  background: #f1f1f1;
+  border-radius: 15px;
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Medalha */
+.medal-img {
+  width: 200px;
+  border-radius: 50%;
+  margin: 20px auto;
+  display: block;
+}
+.animate {
+  animation: spin 4s linear infinite;
+}
+
+/* Feedback */
+#feedback {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: green;
+}
+
+/* Animações */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0);}
+  50% { transform: translateY(-10px);}
+}
+@keyframes spin {
+  0% { transform: rotate(0);}
+  100% { transform: rotate(360deg);}
+}
+
+
+/* Pontuação */
+.score {
+  font-size: 1.2rem;
+  margin: 10px 0;
+  font-weight: bold;
+  color: #0077ff;
+}
+
+/* Estrelas */
+#stars {
+  margin: 15px 0;
+}
+.star {
+  font-size: 2rem;
+  color: gold;
+  margin: 0 5px;
+  opacity: 0.3;
+  transition: opacity 0.5s;
+}
+.star.active {
+  opacity: 1;
+}
+
+
+.img-logo {
+    width: 93vw;
+    height: 94vh;
+    position: absolute;
+    z-index: -1;
+    border-radius: 30px;
+     box-shadow: #005bb5 7px 7px 20px 7px;
+}
