@@ -13,7 +13,7 @@ let words = [
   {img: "./assets/abobora.png", word: "Abóbora", fonema: "A", audio: "assets/abobora.mpeg"},
   {img: "./assets/repolho.png", word: "Repolho", fonema: "R", audio: "assets/repolho.mpeg"},
   {img: "./assets/maca.png", word: "Maçã", fonema: "M", audio: "assets/maca.mpeg"},
-  {img: "./assets/banana.png", word: "Banana", fonema: "B", audio: "assets/Banana.mpeg"},
+  {img: "./assets/banana.png", word: "Banana", fonema: "B", audio: "assets/banana.mpeg"},
   {img: "./assets/manga.png", word: "Manga", fonema: "M", audio: "assets/manga.mpeg"},
   {img: "./assets/uva.png", word: "Uva", fonema: "U", audio: "assets/uva.mpeg"},
 ];
@@ -62,6 +62,8 @@ function selectCard(card, item) {
   audio.play();
 
   document.getElementById("feedback").textContent = `Você escolheu: ${item.word} (Fonema: ${item.fonema})`;
+
+
 }
 
 function checkAnswer() {
