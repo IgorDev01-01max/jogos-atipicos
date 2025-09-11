@@ -8,7 +8,7 @@
 /* Fonte e layout */
 body {
   font-family: 'Arial Rounded MT Bold', Arial, sans-serif;
-  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  background: linear-gradient(135deg, #094477, #066d72);
   height: 100vh;
   display: flex;
   justify-content: center;
@@ -20,7 +20,7 @@ body {
 #game-container {
   width: 90%;
   max-width: 800px;
-  background: #b2d7f5;
+  background: #286da5;
   border-radius: 20px;
   padding: 20px;
   box-shadow: 0 8px 30px rgba(0,0,0,0.2);
@@ -40,7 +40,7 @@ body {
 .title {
   font-size: 2.5rem;
   margin-bottom: 10px;
-  color: #ce20d4;
+  color: #780a7c;
   box-shadow: #5127c7 3px 3px 20px 3px;
   animation: bounce 2s infinite;
 }
@@ -60,7 +60,7 @@ body {
   font-size: 1.5rem;
   font-weight: bold;
   cursor: pointer;
-  background: rgb(196, 13, 125);
+  background: rgb(148, 5, 93);
   color: #000;
   transition: transform 0.2s, background 0.2s;
 }
