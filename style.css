@@ -60,13 +60,14 @@ body {
   font-size: 1.5rem;
   font-weight: bold;
   cursor: pointer;
-  background: rgb(148, 5, 93);
-  color: #000;
+  background: rgb(30, 28, 202);
+  color: #020c35;
   transition: transform 0.2s, background 0.2s;
 }
 .btn:hover {
   transform: scale(1.1);
   background: #005bb5;
+  color: #d10505;
 }
 
 /* Cards */
