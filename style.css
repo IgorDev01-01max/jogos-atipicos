@@ -8,7 +8,7 @@
 /* Fonte e layout */
 body {
   font-family: 'Arial Rounded MT Bold', Arial, sans-serif;
-  background: linear-gradient(135deg, #094477, #066d72);
+  background: linear-gradient(135deg, #f78b27, #0bc2cc);
   height: 100vh;
   display: flex;
   justify-content: center;
@@ -20,7 +20,7 @@ body {
 #game-container {
   width: 90%;
   max-width: 800px;
-  background: #286da5;
+  background: #07c547;
   border-radius: 20px;
   padding: 20px;
   box-shadow: 0 8px 30px rgba(0,0,0,0.2);
