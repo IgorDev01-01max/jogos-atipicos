@@ -61,7 +61,7 @@ body {
   font-weight: bold;
   cursor: pointer;
   background: rgb(30, 28, 202);
-  color: #020c35;
+  color: white;
   transition: transform 0.2s, background 0.2s;
 }
 .btn:hover {
